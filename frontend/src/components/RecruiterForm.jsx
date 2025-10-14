@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 
 // The URL of your FastAPI backend
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://agentic-ai-backend.onrender.com/upload";
 
 function RecruiterForm() {
   const [resumeFile, setResumeFile] = useState(null);
