@@ -1,0 +1,142 @@
+[
+  {
+    "timestamp": "2025-10-12T20:24:11.816469",
+    "candidate": {
+      "name": "Unknown",
+      "email": "not_found@example.com",
+      "phone": null,
+      "experience_years": 0.0,
+      "skills": [],
+      "projects_count": 0
+    },
+    "job": {
+      "title": "AI Engineer",
+      "location": "Remote"
+    },
+    "evaluation": {
+      "match_score": 5.5,
+      "recommendation": "reject",
+      "matching_skills": [],
+      "missing_skills": [
+        "machine learning knowledge (regression, classification, etc.)",
+        "programming skills (python, r, or similar)"
+      ],
+      "reasoning": "Insufficient alignment with job requirements. Missing 2 required skills: machine learning knowledge (regression, classification, etc.), programming skills (python, r, or similar)."
+    },
+    "outreach": {
+      "email_sent": false,
+      "email_reason": "Candidate not shortlisted"
+    },
+    "status": "rejected"
+  },
+  {
+    "timestamp": "2025-10-13T12:43:23.113734",
+    "candidate": {
+      "name": "Unknown",
+      "email": "not_found@example.com",
+      "phone": null,
+      "experience_years": 0.0,
+      "skills": [],
+      "projects_count": 0
+    },
+    "job": {
+      "title": "AI Analyst",
+      "location": "Hyderabad"
+    },
+    "evaluation": {
+      "match_score": 0.0,
+      "recommendation": "reject",
+      "matching_skills": [],
+      "missing_skills": [
+        "aiml"
+      ],
+      "reasoning": "Insufficient alignment with job requirements. Missing 1 required skill: aiml."
+    },
+    "outreach": {
+      "email_sent": false,
+      "email_reason": "Candidate not shortlisted"
+    },
+    "status": "rejected"
+  },
+  {
+    "timestamp": "2025-10-13T12:56:30.148629",
+    "candidate": {
+      "name": "Unknown",
+      "email": "not_found@example.com",
+      "phone": null,
+      "experience_years": 0.0,
+      "skills": [],
+      "projects_count": 0
+    },
+    "job": {
+      "title": "AI Developer",
+      "location": "Hyderabad, India"
+    },
+    "evaluation": {
+      "match_score": 0,
+      "recommendation": "reject",
+      "matching_skills": [],
+      "missing_skills": [],
+      "reasoning": ""
+    },
+    "outreach": {
+      "email_sent": false,
+      "email_reason": "Invalid match data"
+    },
+    "status": "rejected"
+  },
+  {
+    "timestamp": "2025-10-13T13:14:11.619371",
+    "candidate": {
+      "name": "Unknown",
+      "email": "not_found@example.com",
+      "phone": null,
+      "experience_years": 0.0,
+      "skills": [],
+      "projects_count": 0
+    },
+    "job": {
+      "title": "AI Developer",
+      "location": "Hyderabad"
+    },
+    "evaluation": {
+      "match_score": 0,
+      "recommendation": "reject",
+      "matching_skills": [],
+      "missing_skills": [],
+      "reasoning": ""
+    },
+    "outreach": {
+      "email_sent": false,
+      "email_reason": "Invalid match data"
+    },
+    "status": "rejected"
+  },
+  {
+    "timestamp": "2025-10-13T13:19:50.059542",
+    "candidate": {
+      "name": "Unknown",
+      "email": "not_found@example.com",
+      "phone": null,
+      "experience_years": 0.0,
+      "skills": [],
+      "projects_count": 0
+    },
+    "job": {
+      "title": "AI Developer",
+      "location": "Hyderabad"
+    },
+    "evaluation": {
+      "match_score": 0,
+      "recommendation": "unable_to_process",
+      "matching_skills": [],
+      "missing_skills": [],
+      "reasoning": ""
+    },
+    "outreach": {
+      "email_sent": false,
+      "email_reason": "Invalid match data"
+    },
+    "status": "rejected"
+  }
+]
