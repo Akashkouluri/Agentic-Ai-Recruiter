@@ -20,3 +20,4 @@ numpy
 sqlite-utils
 sqlalchemy
 jinja2
+scikit-learn
