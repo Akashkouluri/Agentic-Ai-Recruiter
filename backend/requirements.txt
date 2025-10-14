@@ -19,5 +19,4 @@ requests
 numpy
 sqlite-utils
 sqlalchemy
-smtplib3
 jinja2
